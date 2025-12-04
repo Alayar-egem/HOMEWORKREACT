@@ -1,0 +1,33 @@
+.footer {
+  padding: 25px;
+  background: #222;
+  color: #bbb;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer_links{
+    display: flex;
+  gap: 20px;
+  color: #bbb;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+.footer_socials {
+  display: flex;
+  gap: 20px;
+  color: #bbb;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+
+.footer_link:hover{
+    color: #fff;
+  transform: translateY(-2px);
+}
+.footer_social:hover {
+  color: #fff;
+  transform: translateY(-2px);
+}
